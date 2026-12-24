@@ -1,5 +1,5 @@
 /*
-Copyright © 2026 Eduardo Zaffari Monteiro
+Copyright © 2026 Eduardo Zaffari Monteiro <eduardozaffarimonteiro@gmail.com>
 */
 package cmd
 
